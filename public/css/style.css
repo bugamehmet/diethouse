@@ -1,0 +1,277 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  color: #06213f;
+  background: #fff;
+}
+
+.container {
+  width: 70%;
+  max-width: 1180px;
+  margin: auto;
+}
+
+.site-header {
+  background: #fff;
+  height: 78px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 42px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #111;
+  margin-left: 35px;
+  font-weight: 600;
+}
+
+.nav-btn {
+  background: #d8ff1f;
+  color: #1f5c2e;
+  padding: 14px 24px;
+  border-radius: 6px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #4c9428, #72b33d);
+  color: white;
+  text-align: center;
+  padding: 70px 0 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.badge {
+  background: rgba(255,255,255,0.18);
+  padding: 13px 28px;
+  border-radius: 30px;
+  display: inline-block;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 22px;
+}
+
+.hero p {
+  font-size: 19px;
+  line-height: 1.7;
+  max-width: 720px;
+  margin: 0 auto 35px;
+}
+
+.hero-buttons a {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 16px 30px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background: #d8ff1f;
+  color: #1f5c2e;
+}
+
+.btn-secondary {
+  color: white;
+}
+
+.hero-image {
+  margin: 55px auto 0;
+  max-width: 850px;
+  border-radius: 18px 18px 0 0;
+  overflow: hidden;
+}
+
+.hero-image img {
+  width: 100%;
+  display: block;
+}
+
+.services,
+.how,
+.menu {
+  padding: 90px 0;
+  text-align: center;
+}
+
+.section-label {
+  color: #4c9428;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+h2 {
+  font-size: 38px;
+  margin: 18px 0;
+}
+
+.section-desc {
+  max-width: 620px;
+  margin: 0 auto 60px;
+  color: #5d6b7a;
+  line-height: 1.7;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 35px;
+}
+
+.service-card {
+  padding: 35px 20px;
+  border-radius: 28px;
+}
+
+.service-card .icon {
+  font-size: 42px;
+  margin-bottom: 22px;
+}
+
+.service-card h3 {
+  font-size: 18px;
+}
+
+.pink { background: #ffeef2; color: #ff3f58; }
+.blue { background: #eaf8ff; color: #2d9be8; }
+.yellow { background: #fff6cf; color: #d6a400; }
+.green { background: #e8fff0; color: #289b50; }
+
+.how {
+  background: #f8fbf3;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-top: 50px;
+}
+
+.steps div {
+  background: white;
+  padding: 35px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.steps span {
+  background: #4c9428;
+  color: white;
+  width: 52px;
+  height: 52px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 45px;
+}
+
+.menu-card {
+  background: #1f5c2e;
+  color: white;
+  padding: 35px;
+  border-radius: 24px;
+}
+
+.menu-card h3 {
+  color: #d8ff1f;
+  margin-bottom: 18px;
+}
+
+.menu-card p {
+  margin-bottom: 10px;
+}
+
+.contact {
+  margin: 60px auto;
+  width: 70%;
+  background: linear-gradient(135deg, #4c9428, #1f5c2e);
+  color: white;
+  text-align: center;
+  padding: 60px 30px;
+  border-radius: 35px;
+}
+
+.contact h2 {
+  font-size: 36px;
+}
+
+.contact p {
+  margin-bottom: 30px;
+}
+
+.contact a {
+  background: #d8ff1f;
+  color: #1f5c2e;
+  text-decoration: none;
+  padding: 16px 32px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.footer {
+  background: #153d20;
+  color: white;
+  text-align: center;
+  padding: 28px;
+}
+
+@media (max-width: 900px) {
+  .container,
+  .contact {
+    width: 90%;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0 8px;
+    font-size: 14px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .service-grid,
+  .steps,
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+}
